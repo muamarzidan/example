@@ -87,9 +87,9 @@ export const ExperimentProvider = ({ children }) => {
       if (!nextValue) {
         queryClient.clear();
         try {
-          localStorage.removeItem('MOVIE_METADATA_QUERY_CACHE');
+          localStorage.removeItem('MOVIE_QUERY_CACHE');
         } catch (e) {
-          console.warn('Failed to clear MOVIE_METADATA_QUERY_CACHE:', e);
+          console.warn('Failed to clear MOVIE_QUERY_CACHE:', e);
         }
       }
       return nextValue;

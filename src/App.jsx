@@ -19,7 +19,7 @@ const queryClient = new QueryClient({
 
 const persister = createSyncStoragePersister({
   storage: typeof window !== 'undefined' ? window.localStorage : undefined,
-  key: 'MOVIE_METADATA_QUERY_CACHE',
+  key: 'MOVIE_QUERY_CACHE',
 });
 
 export default function App() {
